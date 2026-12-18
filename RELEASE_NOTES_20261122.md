@@ -1,4 +1,4 @@
-# LineageOS-24.0-20261124-UNOFFICIAL-malmo
+# LineageOS-Recovery-malmo
 
 ## Fixed Bugs:
 - Fixed the issue of delayed startup to recovery.
